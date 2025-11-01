@@ -14,7 +14,7 @@ config/name="FpsDeathmatch - Sample Multiplayer game for GodotCon Boston"
 config/description="This project demonstrates the multiplayer capabilities of the Godot Game Engine.
 Built for GodotCon Boston by Travh98."
 run/main_scene="uid://clroff7vduxfd"
-config/features=PackedStringArray("4.4", "Forward Plus")
+config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="uid://7mthi121ly72"
 
 [autoload]

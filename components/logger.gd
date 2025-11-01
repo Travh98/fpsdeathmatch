@@ -1,4 +1,4 @@
-class_name Logger
+#class_name Logger
 extends Node
 
 ## Hooks up all the signals from components to the logging autoload.
